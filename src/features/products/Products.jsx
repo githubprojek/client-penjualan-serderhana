@@ -341,17 +341,17 @@ const Products = () => {
                   <td className="py-3 text-gray-600">{formatDate(product.createdAt)}</td>
                   <td className="py-3">
                     <div className="flex justify-center gap-2">
-                      {isSeller ||
-                        (isAdmin && (
-                          <button
-                            onClick={() => openSellModal(product)}
-                            className="p-2 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition-colors disabled:bg-gray-300 disabled:cursor-not-allowed"
-                            title="Jual Produk"
-                            disabled={product.stock === 0 || product.stock === null}
-                          >
-                            <ShoppingCart size={16} />
-                          </button>
-                        ))}
+                      {/* Render button jika Admin atau Seller */}
+                      {(isSeller || isAdmin) && (
+                        <button
+                          onClick={() => openSellModal(product)}
+                          className="p-2 bg-blue-500 text-white rounded-full hover:bg-blue-600 transition-colors disabled:bg-gray-300 disabled:cursor-not-allowed"
+                          title="Jual Produk"
+                          disabled={product.stock === 0 || product.stock === null}
+                        >
+                          <ShoppingCart size={16} />
+                        </button>
+                      )}
 
                       {/* Edit & Delete buttons - only for Admin */}
                       {isAdmin && (

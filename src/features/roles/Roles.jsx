@@ -155,7 +155,7 @@ const Roles = () => {
         <div className="flex items-center gap-2 text-blue-600 bg-blue-50 px-4 py-3 rounded-lg border border-blue-200">
           <Lock className="w-5 h-5" />
           <span className="text-sm">
-            Anda login sebagai <strong>{user?.role?.name || user?.roleName || "User"}</strong>. Hanya Admin yang dapat menambah, mengedit, atau menghapus role.
+            Anda login sebagai <strong>{currentUser?.role?.name || user?.roleName || "User"}</strong>. Hanya Admin yang dapat menambah, mengedit, atau menghapus role.
           </span>
         </div>
       )}
