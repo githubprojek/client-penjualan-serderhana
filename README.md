@@ -1,16 +1,54 @@
-# React + Vite
+# Junior Fullstack Test
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Deskripsi Proyek
 
-Currently, two official plugins are available:
+Proyek ini adalah aplikasi fullstack yang dibangun dengan menggunakan React untuk frontend. Aplikasi ini dirancang untuk mengelola pengguna, produk, dan peran dalam sistem.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Fitur Utama
 
-## React Compiler
+- **Frontend**:
+  - Dibangun dengan **React** dan **Vite** untuk pengembangan yang cepat dan efisien.
+  - Menggunakan **React Router** untuk navigasi antar halaman.
+  - Komponen UI yang dapat digunakan kembali seperti Navbar, Sidebar, dan Modal.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Teknologi yang Digunakan
 
-## Expanding the ESLint configuration
+- **Frontend**:
+  - React
+  - Vite
+  - Axios (untuk melakukan permintaan HTTP)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Cara Instalasi
+
+1. Clone repositori ini:
+
+   ```bash
+   git clone <URL_REPOSITORI>
+   cd junior-fullstack-tes
+   ```
+
+2. Instal dependensi:
+
+   ```bash
+   cd client
+   npm install
+   ```
+
+3. Jalankan aplikasi:
+   - Untuk frontend:
+     ```bash
+     cd client
+     npm run dev
+     ```
+
+## Contoh Penggunaan
+
+- Setelah aplikasi berjalan, buka browser dan akses `http://localhost:3000` untuk frontend.
+
+## Kontribusi
+
+Silakan ajukan permintaan tarik (pull request) jika Anda ingin berkontribusi pada proyek ini.
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah MIT License.
